@@ -157,3 +157,9 @@ test_data/
 test_logs/
 *.db-shm
 *.db-wal
+
+# Local test artifacts
+test_output/
+local_debug/
+*.local.json
+
