@@ -158,3 +158,14 @@ curl http://127.0.0.1:8000/health
 
 The project includes built-in service layers, rate-limiting, WAL database connection pooling, and automated test suites to ensure zero-downtime operations and SLA compliance.
 
+
+## Environment Setup
+
+Copy `.env.example` to `.env` and fill in the required values before running the application.
+
+```bash
+cp .env.example .env
+```
+
+Refer to `docs/architecture.md` for a full system overview.
+
